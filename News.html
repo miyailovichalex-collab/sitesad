@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости — Сказочный Лес</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container header-inner">
+             <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <img src="img\Logo.png">
+                </div>
+                <div class="logo-text">
+                    <div class="logo-name">Сказочный<br>Лес</div>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="programs.html">Программы</a>
+                <a href="schedule.html">Расписание</a>
+                <a href="teachers.html">Педагоги</a>
+                <a href="news.html" class="active">Новости</a>
+                <a href="gallery.html">Галерея</a>
+                <a href="about.html">О саде</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <div class="header-actions">
+                <a href="signup.html" class="btn btn-primary">Записаться</a>
+                <a href="Login.php" class="login">Войти</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">Главная</a>
+            <span class="sep">›</span>
+            <span>Новости и объявления</span>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Новости и объявления</h1>
+            <p>Будьте в курсе жизни нашего сада</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <!-- Поиск и фильтры -->
+            <div class="news-controls">
+                <input type="text" class="search-input" placeholder="Поиск по новостям...">
+                <div class="news-filter">
+                    <span class="filter-label">Фильтр:</span>
+                    <button class="filter-pill active">Все</button>
+                    <button class="filter-pill">Объявления</button>
+                    <button class="filter-pill">Акции</button>
+                </div>
+            </div>
+
+            <!-- Featured + сайдбар -->
+            <div class="news-layout">
+                <article class="featured-news">
+                    <div class="news-image">
+                        <img class="news-image" src="img\image copy 9.png">
+                    </div>
+                    <div class="featured-body">
+                        <span class="tag">Мероприятие</span>
+                        <h2>Весенний праздник «Здравствуй, лето!»</h2>
+                        <p>Наши воспитанники порадовали родителей замечательным концертом. Дети исполнили стихи, танцы и песни. Фотоотчёт уже в галерее.</p>
+                        <div class="featured-bottom">
+                            <span class="news-date">15 мая 2025</span>
+                            <a href="news.html" class="news-link">Читать полностью →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <aside class="events-card">
+                    <h3>Ближайшие события</h3>
+                    <div class="event-item">
+                        <div class="event-item-content">
+                            <h4>День защиты детей</h4>
+                            <p>Праздник с конкурсами и подарками для всех детей</p>
+                        </div>
+                        <span class="event-date">1 июня</span>
+                    </div>
+                    <div class="event-item">
+                        <div class="event-item-content">
+                            <h4>Летний лагерь</h4>
+                            <p>Запись на июльскую смену открыта</p>
+                        </div>
+                        <span class="event-date">Июль</span>
+                    </div>
+                    <div class="event-item">
+                        <div class="event-item-content">
+                            <h4>День открытых дверей</h4>
+                            <p>Приглашаем всех желающих познакомиться с садом</p>
+                        </div>
+                        <span class="event-date">14 июня</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Все события →</a>
+                </aside>
+            </div>
+
+            <!-- Сетка карточек -->
+            <div class="news-cards-grid">
+                <article class="news-card-v2">
+                    <div class="news-image">
+                        <img class="news-image" src="img\Vty.yjdjcnb.png">
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Объявление</span>
+                        <h3>Новое меню на июнь</h3>
+                        <p>Шеф-повар разработал летнее меню с сезонными фруктами</p>
+                        <div class="card-foot">
+                            <span class="news-date">8 мая 2025</span>
+                            <a href="news.html" class="news-link">Читать →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card-v2">
+                    <div class="news-image">
+                        <img class="news-image" src="img\image copy 10.png">
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Акция</span>
+                        <h3>Скидка при записи до 1 июня</h3>
+                        <p>Первый месяц с 10% скидкой для новых воспитанников</p>
+                        <div class="card-foot">
+                            <span class="news-date">1 мая 2025</span>
+                            <a href="news.html" class="news-link">Читать →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card-v2">
+                    <div class="news-image">
+                        <img class="news-image" src="img\Субботник с семьей.png">
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Мероприятие</span>
+                        <h3>Субботник всей семьёй</h3>
+                        <p>Вместе с родителями облагородили территорию детского сада</p>
+                        <div class="card-foot">
+                            <span class="news-date">25 апреля 2025</span>
+                            <a href="news.html" class="news-link">Читать →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card-v2">
+                    <div class="news-image">
+                        <img class="news-image" src="img\Открытый урок оп математике.png">
+                    </div>
+                    <div class="card-body">
+                        <h3>Открытый урок по математике</h3>
+                        <p>Родители смогли наблюдать за занятием со стороны</p>
+                        <div class="card-foot">
+                            <span class="news-date">18 апреля 2025</span>
+                            <a href="news.html" class="news-link">Читать →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card-v2">
+                    <div class="news-image">
+                        <img class="news-image" src="img\Pasha.png">
+                    </div>
+                    <div class="card-body">
+                        <h3>Пасхальная ярмарка</h3>
+                        <p>Дети украсили яйца и испекли куличи вместе с педагогами</p>
+                        <div class="card-foot">
+                            <span class="news-date">10 апреля 2025</span>
+                            <a href="news.html" class="news-link">Читать →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="img\white_logo.png">
+                    </div>
+                    <div>
+                        <div class="logo-name">Сказочный Лес</div>
+                        <div class="logo-sub">Частный детский сад</div>
+                    </div>
+                </div>
+                <div>
+                    <h4>Разделы</h4>
+                    <ul class="footer-list">
+                        <li><a href="programs.html">Программы и услуги</a></li>
+                        <li><a href="schedule.html">Расписание</a></li>
+                        <li><a href="teachers.html">Педагоги</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Для родителей</h4>
+                    <ul class="footer-list">
+                        <li><a href="gallery.html">Фотогалерея</a></li>
+                        <li><a href="news.html">Новости</a></li>
+                        <li><a href="reviews.html">Отзывы</a></li>
+                        <li><a href="account.php">Личный кабинет</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <ul class="footer-list">
+                        <li>г. Москва, ул. Абвгдежзийк, 1</li>
+                        <li>+7 (495) 000-00-00</li>
+                        <li>info@skazles.ru</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 Сказочный Лес. Все права защищены.</div>
+        </div>
+    </footer>
+
+</body>
+</html>

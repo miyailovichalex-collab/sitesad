@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Записаться на экскурсию — Сказочный Лес</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <img src="img\Logo.png">
+                </div>
+                <div class="logo-text">
+                    <div class="logo-name">Сказочный<br>Лес</div>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="programs.html">Программы</a>
+                <a href="schedule.html">Расписание</a>
+                <a href="teachers.html">Педагоги</a>
+                <a href="news.html">Новости</a>
+                <a href="gallery.html">Галерея</a>
+                <a href="about.html">О саде</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <div class="header-actions">
+                <a href="signup.html" class="btn btn-primary">Записаться</a>
+                <a href="Login.php" class="login">Войти</a>
+            </div>
+        </div>
+    </header>
+
+  
+    <div class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">Главная</a>
+            <span class="sep">›</span>
+            <span>Запись на экскурсию</span>
+        </div>
+    </div>
+
+  
+    <section class="page-hero">
+        <div class="container">
+            <h1>Записаться на экскурсию</h1>
+            <p>Познакомьтесь с садом, педагогами и группами вживую</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <!-- Тип визита -->
+            <div class="visit-type">
+                <div class="visit-type-title">Выберите тип визита</div>
+                <div class="visit-type-grid">
+                    <div class="visit-option selected">
+                        <h4>Экскурсия</h4>
+                        <p>Знакомство с садом</p>
+                    </div>
+                    <div class="visit-option">
+                        <h4>Пробное посещение</h4>
+                        <p>1 день с группой</p>
+                    </div>
+                    <div class="visit-option">
+                        <h4>Консультация</h4>
+                        <p>Беседа с директором</p>
+                    </div>
+                </div>
+            </div>
+
+          
+            <div class="signup-layout">
+                <!-- Форма -->
+                <form class="form-card">
+                    <div class="form-section">
+                        <h3>Данные заявителя</h3>
+                        <div class="form-row">
+                            <div class="field">
+                                <label>Имя *</label>
+                                <input type="text" placeholder="Имя родителя">
+                            </div>
+                            <div class="field">
+                                <label>Фамилия *</label>
+                                <input type="text" placeholder="Фамилия">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="field">
+                                <label>Телефон *</label>
+                                <input type="tel" placeholder="+7 (___) ___-__-__">
+                            </div>
+                            <div class="field">
+                                <label>Электронная почта *</label>
+                                <input type="email" placeholder="example@mail.ru">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Информация о ребёнке</h3>
+                        <div class="form-row">
+                            <div class="field">
+                                <label>Возраст ребёнка *</label>
+                                <select>
+                                    <option>2 года</option>
+                                    <option>3 года</option>
+                                    <option>4 года</option>
+                                    <option>5 лет</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label>Желаемая группа *</label>
+                                <select>
+                                    <option>Младшая (1,5 – 3 года)</option>
+                                    <option>Средняя (3 – 5 лет)</option>
+                                    <option>Старшая (5 – 7 лет)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Дата и время визита</h3>
+                        <div class="form-row">
+                            <div class="field">
+                                <label>Предпочтительная дата</label>
+                                <input type="text" placeholder="ДД.ММ.ГГГГ">
+                            </div>
+                            <div class="field">
+                                <label>Удобное время</label>
+                                <select>
+                                    <option>10:00 – 12:00</option>
+                                    <option>12:00 – 14:00</option>
+                                    <option>14:00 – 16:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row single">
+                            <div class="field">
+                                <label>Комментарий (необязательно)</label>
+                                <textarea placeholder="Дополнительные вопросы или пожелания..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checkbox-row">
+                        <input type="checkbox" id="consent" checked>
+                        <label for="consent">Согласен(на) на обработку персональных данных *</label>
+                    </div>
+
+                    <div class="captcha">
+                        <div class="box"></div>
+                        <span>Я не робот</span>
+                    </div>
+
+                    <div>
+                        <button type="submit" class="btn btn-primary btn-lg">Отправить заявку</button>
+                    </div>
+                </form>
+
+               
+                <aside class="signup-sidebar">
+                    <div class="info-card">
+                        <h3>Как проходит экскурсия</h3>
+                        <ol class="steps-list">
+                            <li>
+                                <strong>Вы подаёте заявку</strong>
+                                <small>Получите подтверждение на e-mail</small>
+                            </li>
+                            <li>
+                                <strong>Знакомство с садом</strong>
+                                <small>Администратор проведёт тур (45 мин)</small>
+                            </li>
+                            <li>
+                                <strong>Встреча с педагогом</strong>
+                                <small>Задайте все вопросы напрямую</small>
+                            </li>
+                            <li>
+                                <strong>Подача документов</strong>
+                                <small>При желании — оформление на месте</small>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Контакты для записи</h3>
+                        <ul class="contact-list">
+                            <li>+7 (495) 000-00-00</li>
+                            <li>info@skazles.ru</li>
+                            <li>Telegram: @skazles</li>
+                            <li>Пн-Пт: 9:00 – 19:00, Сб: 10:00 – 14:00</li>
+                        </ul>
+                    </div>
+
+                    <div class="success-card">
+                        <h3>Заявка принята!</h3>
+                        <p>Ждите звонка в течение 2 часов в рабочее время</p>
+                        <div class="status">Статус — в личном кабинете</div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+  
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="img\white_logo.png">
+                    </div>
+                    <div>
+                        <div class="logo-name">Сказочный Лес</div>
+                        <div class="logo-sub">Частный детский сад</div>
+                    </div>
+                </div>
+                <div>
+                    <h4>Разделы</h4>
+                    <ul class="footer-list">
+                        <li><a href="programs.html">Программы и услуги</a></li>
+                        <li><a href="schedule.html">Расписание</a></li>
+                        <li><a href="teachers.html">Педагоги</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Для родителей</h4>
+                    <ul class="footer-list">
+                        <li><a href="gallery.html">Фотогалерея</a></li>
+                        <li><a href="news.html">Новости</a></li>
+                        <li><a href="reviews.html">Отзывы</a></li>
+                        <li><a href="account.php">Личный кабинет</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <ul class="footer-list">
+                        <li>г. Москва, ул. Абвгдежзийк, 1</li>
+                        <li>+7 (495) 000-00-00</li>
+                        <li>info@skazles.ru</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2025 Сказочный Лес. Все права защищены.</div>
+        </div>
+    </footer>
+
+</body>
+</html>

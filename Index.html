@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сказочный Лес — Частный детский сад</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <img  src="img\Logo.png">
+                </div>
+                <div class="logo-text">
+                    <div class="logo-name">Сказочный<br>Лес</div>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="programs.html">Программы</a>
+                <a href="schedule.html">Расписание</a>
+                <a href="teachers.html">Педагоги</a>
+                <a href="news.html">Новости</a>
+                <a href="gallery.html">Галерея</a>
+                <a href="about.html">О саде</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <div class="header-actions">
+                <a href="signup.html" class="btn btn-primary">Записаться</a>
+                <a href="Login.php" class="login">Войти</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Сказочный<br>Лес</h1>
+                    <p class="hero-subtitle">Частный детский сад<br>для детей от 1,5 до 7 лет</p>
+                    <ul class="hero-list">
+                        <li>Индивидуальный подход к каждому ребёнку</li>
+                        <li>Развивающие программы и кружки</li>
+                        <li>Питание и медицинское сопровождение</li>
+                    </ul>
+                    <div class="hero-buttons">
+                        <a href="signup.html" class="btn btn-primary">Записаться на экскурсию</a>
+                        <a href="about.html" class="btn btn-outline">Подробнее о саде</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img class="hero-image" src="img\Vector.png">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Быстрая форма -->
+    <div class="container">
+        <form class="quick-form">
+            <div class="quick-form-row">
+                <div class="field">
+                    <label>Имя ребёнка</label>
+                    <input type="text" placeholder="Введите имя">
+                </div>
+                <div class="field">
+                    <label>Возраст</label>
+                    <input type="text" placeholder="2 года">
+                </div>
+                <div class="field">
+                    <label>Желаемая группа</label>
+                    <select>
+                        <option>Младшая</option>
+                        <option>Средняя</option>
+                        <option>Старшая</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label>Телефон</label>
+                    <input type="tel" placeholder="+7 (___) ___-__-__">
+                </div>
+                <button type="submit" class="btn btn-primary">Отправить заявку</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Преимущества -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Природная среда</h3>
+                    <p>Большой двор с садом, огородом и зоной отдыха</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Авторские программы</h3>
+                    <p>Развитие по методикам ФГОС и нашим собственным</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Домашнее питание</h3>
+                    <p>Повар готовит на месте, меню согласовано с диетологом</p>
+                </div>
+                <div class="feature-card">          
+                    <h3>Медсопровождение</h3>
+                    <p>Медсестра на месте, регулярные осмотры</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Программы и группы -->
+    <section id="programs" class="section" style="padding-top: 0;">
+        <div class="container">
+            <h2 class="section-title">Программы и группы</h2>
+            <p class="section-subtitle">Подберите группу по возрасту и интересам ребёнка</p>
+            <div class="programs-grid">
+                <div class="program-card featured">
+                    <h3>Младшая группа</h3>
+                    <p class="program-age">1,5 – 3 года</p>
+                    <ul class="program-list">
+                        <li>Адаптация к детскому коллективу</li>
+                        <li>Игровые занятия</li>
+                        <li>Мини-группы до 8 детей</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-primary">Подробнее</a>
+                </div>
+                <div class="program-card">
+                    <h3>Средняя группа</h3>
+                    <p class="program-age">3 – 5 лет</p>
+                    <ul class="program-list">
+                        <li>Развитие речи и мышления</li>
+                        <li>Творчество, музыка, спорт</li>
+                        <li>Подготовка к самостоятельной жизни</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-outline">Подробнее</a>
+                </div>
+                <div class="program-card">
+                    <h3>Старшая группа</h3>
+                    <p class="program-age">5 – 7 лет</p>
+                    <ul class="program-list">
+                        <li>Подготовка к школе</li>
+                        <li>Логика, чтение, математика</li>
+                        <li>Расширенные программы</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-outline">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Новости -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <h2 class="section-title">Последние новости</h2>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="img\image.png">
+                    </div>
+                    <div class="news-body">
+                        <div class="news-date">15 мая 2025</div>
+                        <h3>Весенний праздник в саду</h3>
+                        <p>Дети нашего сада устроили концерт для родителей с танцами и стихами.</p>
+                        <a href="news.html" class="news-link">Читать далее →</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="img\image copy.png">
+                    </div>
+                    <div class="news-body">
+                        <div class="news-date">6 мая 2025</div>
+                        <h3>Новое меню на июнь готово</h3>
+                        <p>Шеф-повар разработал летнее меню с сезонными овощами.</p>
+                        <a href="news.html" class="news-link">Читать далее →</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="img\image copy 2.png">
+                    </div>
+                    <div class="news-body">
+                        <div class="news-date">1 мая 2025</div>
+                        <h3>Открыта запись на лето</h3>
+                        <p>Подайте заявку онлайн — мы свяжемся с вами в течение 2 часов.</p>
+                        <a href="news.html" class="news-link">Читать далее →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Фотоотчёты -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <h2 class="section-title">Фотоотчёты</h2>
+            <div class="photos-grid">
+                <div class="photo-tile">
+                    <img class="photo-tile" src="img\image copy 5.png">
+                </div>
+                <div class="photo-tile">
+                    <img class="photo-tile" src="img\image copy 6.png">
+                </div>
+                <div class="photo-tile">
+                    <img class="photo-tile" src="img\image copy 7.png">
+                </div>
+                <div class="photo-tile">
+                    <img class="photo-tile" src="img\image copy 8.png">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <h2 class="section-title">Отзывы родителей</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">Очень довольны садом! Дочка идёт сюда с удовольствием, педагоги внимательные и добрые. Рекомендуем всем!</p>
+                    <div class="review-author">
+                        <div class="review-avatar"><!-- Фото --></div>
+                        <div>
+                            <div class="review-name">Анна Иванова</div>
+                            <div class="review-role">Мама Софии, 4 года</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">Отличная атмосфера, чувствуется, что детям нравится. Воспитатели находят подход к каждому ребёнку.</p>
+                    <div class="review-author">
+                        <div class="review-avatar"><!-- Фото --></div>
+                        <div>
+                            <div class="review-name">Сергей Петров</div>
+                            <div class="review-role">Папа Димы, 5 лет</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">Удобное расписание, чудесный сайт, быстрая связь с воспитателями. Питание вкусное, ребёнок доволен.</p>
+                    <div class="review-author">
+                        <div class="review-avatar"><!-- Фото --></div>
+                        <div>
+                            <div class="review-name">Ольга Смирнова</div>
+                            <div class="review-role">Мама Артёма, 3 года</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="container">
+        <div class="cta-banner">
+            <h2>Готовы познакомиться с садом?</h2>
+            <p>Запишитесь на бесплатную экскурсию — познакомим с педагогом и покажем группы</p>
+            <a href="signup.html" class="btn btn-white btn-lg">Записаться на экскурсию</a>
+        </div>
+    </div>
+
+    <!-- Disney персонажи -->
+    <section class="disney-section" id="disney-characters">
+        <div class="container">
+            <div class="disney-head">
+                <div class="title-block">
+                    <h2>Любимые персонажи Дисней</h2>
+                    <p>Для маленьких посетителей нашего сайта — герои, которых обожают наши дети</p>
+                </div>
+                <button class="disney-refresh" type="button">🔄 Обновить</button>
+            </div>
+            <div class="disney-grid"></div>
+            <div class="disney-status"></div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="img\white_logo.png">
+                    </div>
+                    <div>
+                        <div class="logo-name">Сказочный Лес</div>
+                        <div class="logo-sub">Частный детский сад</div>
+                    </div>
+                </div>
+                <div>
+                    <h4>Разделы</h4>
+                    <ul class="footer-list">
+                        <li><a href="programs.html">Программы и услуги</a></li>
+                        <li><a href="schedule.html">Расписание</a></li>
+                        <li><a href="teachers.html">Педагоги</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Для родителей</h4>
+                    <ul class="footer-list">
+                        <li><a href="gallery.html">Фотогалерея</a></li>
+                        <li><a href="news.html">Новости</a></li>
+                        <li><a href="reviews.html">Отзывы</a></li>
+                        <li><a href="account.php">Личный кабинет</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <ul class="footer-list">
+                        <li>г. Москва, ул. Абвгдежзийк, 1</li>
+                        <li>+7 (495) 000-00-00</li>
+                        <li>info@skazles.ru</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 Сказочный Лес. Все права защищены.</div>
+        </div>
+    </footer>
+
+    <script src="js/disney.js"></script>
+</body>
+</html>
